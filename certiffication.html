@@ -4,23 +4,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Certificate Gallery | Ishan Singh</title>
+    <link rel="icon" type="image/png" href="image/ishan logo.png">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="intro.css">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <nav class="navbar">
-        <a href="index.html" class="brand">
-            <img src="image/ishan logo.png" alt="Ishan Singh logo">
-        </a>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="index.html#projects">Projects</a></li>
-            <li><a href="index.html#contact">Contact</a></li>
-        </ul>
-    </nav>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="container page-header">
+            <a href="index.html" class="site-logo">
+                <img src="image/ishan logo.png" width="450" height="200" alt="Ishan Singh home">
+            </a>
+            <nav class="site-navigation" aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#projects">Projects</a></li>
+                    <li><a href="certiffication.html" aria-current="page">Certifications</a></li>
+                    <li class="nav-contact-links">
+                        <a href="index.html#contact">Contact</a>
+                        <a class="button button-secondary header-consulting" href="index.html#consulting">Consulting</a>
+                    </li>
+                </ul>
+            </nav>
+            <button class="theme-toggle icon-button" type="button" aria-label="Light theme" aria-pressed="false"></button>
+        </div>
+    </header>
 
-    <main class="container">
+    <main id="main-content" class="container">
         <section class="gallery-header">
-            <p class="gallery-kicker">Achievements</p>
+            <p class="section-kicker">Achievements</p>
             <h1>Certificate Gallery</h1>
             <p class="gallery-copy">
                 A collection of certifications, bootcamps, internships, and technical learning milestones
@@ -29,161 +42,166 @@
         </section>
 
         <section class="certificates">
-            <article class="certificate-card" onclick="openModal(this)">
-                <img src="certificate/cyber security.png" alt="Cyber Security certificate">
+            <article class="certificate-card">
+                <img loading="lazy" src="certificate/cyber security.png" alt="Cyber Security certificate">
                 <div class="certificate-info">
-                    <h3>Cyber Security</h3>
+                    <h3><button class="certificate-open" type="button">Cyber Security</button></h3>
                     <p>Security concepts and practical fundamentals.</p>
                 </div>
             </article>
 
-            <article class="certificate-card" onclick="openModal(this)">
-                <img src="certificate/DSa_page-0001.jpg" alt="Data Structure and Algorithm certificate">
+            <article class="certificate-card">
+                <img loading="lazy" src="certificate/DSa_page-0001.jpg" alt="Data Structure and Algorithm certificate">
                 <div class="certificate-info">
-                    <h3>Data Structure and Algorithm</h3>
+                    <h3><button class="certificate-open" type="button">Data Structure and Algorithm</button></h3>
                     <p>Core problem solving and algorithmic thinking.</p>
                 </div>
             </article>
 
-            <article class="certificate-card" onclick="openModal(this)">
-                <img src="certificate/AWS Certified Cloud Practitioner certificate_page-0001.jpg" alt="AWS Certified Cloud Practitioner certificate">
+            <article class="certificate-card">
+                <img loading="lazy" src="certificate/AWS Certified Cloud Practitioner certificate_page-0001.jpg" alt="AWS Certified Cloud Practitioner certificate">
                 <div class="certificate-info">
-                    <h3>AWS Certified Cloud Practitioner</h3>
+                    <h3><button class="certificate-open" type="button">AWS Certified Cloud Practitioner</button></h3>
                     <p>Cloud concepts, AWS services, billing, and basics.</p>
                 </div>
             </article>
 
-            <article class="certificate-card" onclick="openModal(this)">
-                <img src="certificate/internship.png" alt="Cyber Security Internship certificate">
+            <article class="certificate-card">
+                <img loading="lazy" src="certificate/internship.png" alt="Cyber Security Internship certificate">
                 <div class="certificate-info">
-                    <h3>Cyber Security Internship</h3>
+                    <h3><button class="certificate-open" type="button">Cyber Security Internship</button></h3>
                     <p>Hands-on internship experience in security workflows.</p>
                 </div>
             </article>
 
-            <article class="certificate-card" onclick="openModal(this)">
-                <img src="certificate/java.png" alt="Java Programming certificate">
+            <article class="certificate-card">
+                <img loading="lazy" src="certificate/java.png" alt="Java Programming certificate">
                 <div class="certificate-info">
-                    <h3>Java Programming</h3>
+                    <h3><button class="certificate-open" type="button">Java Programming</button></h3>
                     <p>Beginner to advanced Java learning journey.</p>
                 </div>
             </article>
 
-            <article class="certificate-card" onclick="openModal(this)">
-                <img src="certificate/aws.jpg" alt="AWS Cloud Foundations certificate">
+            <article class="certificate-card">
+                <img loading="lazy" src="certificate/aws.jpg" alt="AWS Cloud Foundations certificate">
                 <div class="certificate-info">
-                    <h3>AWS Cloud Foundations</h3>
+                    <h3><button class="certificate-open" type="button">AWS Cloud Foundations</button></h3>
                     <p>Cloud architecture and foundational AWS understanding.</p>
                 </div>
             </article>
 
-            <article class="certificate-card" onclick="openModal(this)">
-                <img src="certificate/NVIDIA.jpg" alt="Fundamentals of Deep Learning certificate">
+            <article class="certificate-card">
+                <img loading="lazy" src="certificate/NVIDIA.jpg" alt="Fundamentals of Deep Learning certificate">
                 <div class="certificate-info">
-                    <h3>Fundamentals of Deep Learning</h3>
+                    <h3><button class="certificate-open" type="button">Fundamentals of Deep Learning</button></h3>
                     <p>Neural networks and AI learning fundamentals.</p>
                 </div>
             </article>
 
-            <article class="certificate-card" onclick="openModal(this)">
-                <img src="certificate/agile.jpg" alt="TATA cyber security certificate">
+            <article class="certificate-card">
+                <img loading="lazy" src="certificate/agile.jpg" alt="TATA cyber security certificate">
                 <div class="certificate-info">
-                    <h3>Cyber Security from TATA</h3>
+                    <h3><button class="certificate-open" type="button">Cyber Security from TATA</button></h3>
                     <p>Industry-oriented exposure to cyber practices.</p>
                 </div>
             </article>
 
-            <article class="certificate-card" onclick="openModal(this)">
-                <img src="certificate/python part 1.jpg" alt="Agile Development certificate">
+            <article class="certificate-card">
+                <img loading="lazy" src="certificate/python part 1.jpg" alt="Agile Development certificate">
                 <div class="certificate-info">
-                    <h3>Agile Development</h3>
+                    <h3><button class="certificate-open" type="button">Agile Development</button></h3>
                     <p>Delivery process, sprint flow, and team execution.</p>
                 </div>
             </article>
 
-            <article class="certificate-card" onclick="openModal(this)">
-                <img src="certificate/python part 1.jpg" alt="Python Part 1 certificate">
+            <article class="certificate-card">
+                <img loading="lazy" src="certificate/python part 1.jpg" alt="Python Part 1 certificate">
                 <div class="certificate-info">
-                    <h3>Python Part 1</h3>
+                    <h3><button class="certificate-open" type="button">Python Part 1</button></h3>
                     <p>Programming basics and Python fundamentals.</p>
                 </div>
             </article>
 
-            <article class="certificate-card" onclick="openModal(this)">
-                <img src="certificate/python part 2_page-0001.jpg" alt="Python Part 2 certificate">
+            <article class="certificate-card">
+                <img loading="lazy" src="certificate/python part 2_page-0001.jpg" alt="Python Part 2 certificate">
                 <div class="certificate-info">
-                    <h3>Python Part 2</h3>
+                    <h3><button class="certificate-open" type="button">Python Part 2</button></h3>
                     <p>Intermediate Python concepts and practice.</p>
                 </div>
             </article>
 
-            <article class="certificate-card" onclick="openModal(this)">
-                <img src="certificate/c online_page-0001.jpg" alt="C certificate">
+            <article class="certificate-card">
+                <img loading="lazy" src="certificate/c online_page-0001.jpg" alt="C certificate">
                 <div class="certificate-info">
-                    <h3>C Certificate</h3>
+                    <h3><button class="certificate-open" type="button">C Certificate</button></h3>
                     <p>Core C programming and logic building.</p>
                 </div>
             </article>
 
-            <article class="certificate-card" onclick="openModal(this)">
-                <img src="certificate/codecafe.jpg" alt="CodeCafe Linked List certificate">
+            <article class="certificate-card">
+                <img loading="lazy" src="certificate/codecafe.jpg" alt="CodeCafe Linked List certificate">
                 <div class="certificate-info">
-                    <h3>CodeCafe Linked List</h3>
+                    <h3><button class="certificate-open" type="button">CodeCafe Linked List</button></h3>
                     <p>Conceptual work focused on linked list structures.</p>
                 </div>
             </article>
 
-            <article class="certificate-card" onclick="openModal(this)">
-                <img src="certificate/python bootcam (2)_page-0001.jpg" alt="Python Bootcamp certificate">
+            <article class="certificate-card">
+                <img loading="lazy" src="certificate/python bootcam (2)_page-0001.jpg" alt="Python Bootcamp certificate">
                 <div class="certificate-info">
-                    <h3>Python Bootcamp</h3>
+                    <h3><button class="certificate-open" type="button">Python Bootcamp</button></h3>
                     <p>Fast-paced Python practice and implementation.</p>
                 </div>
             </article>
 
-            <article class="certificate-card" onclick="openModal(this)">
-                <img src="certificate/solo.jpg" alt="SoloLearn C certificate">
+            <article class="certificate-card">
+                <img loading="lazy" src="certificate/solo.jpg" alt="SoloLearn C certificate">
                 <div class="certificate-info">
-                    <h3>C from Solo Learn</h3>
+                    <h3><button class="certificate-open" type="button">C from Solo Learn</button></h3>
                     <p>Self-paced programming certification in C.</p>
                 </div>
             </article>
 
-            <article class="certificate-card" onclick="openModal(this)">
-                <img src="certificate/sql_basic certificate_page-0001.jpg" alt="SQL Basic certificate">
+            <article class="certificate-card">
+                <img loading="lazy" src="certificate/sql_basic certificate_page-0001.jpg" alt="SQL Basic certificate">
                 <div class="certificate-info">
-                    <h3>SQL Basic</h3>
+                    <h3><button class="certificate-open" type="button">SQL Basic</button></h3>
                     <p>Database queries and relational fundamentals.</p>
                 </div>
             </article>
         </section>
     </main>
 
-    <div id="myModal" class="modal">
-        <div class="modal-content">
-            <img id="modal-img" src="" alt="Full-size certificate">
-            <button class="cancel-button" onclick="closeModal()">Close</button>
-        </div>
-    </div>
+    <dialog id="certificate-preview" class="certificate-preview" aria-labelledby="preview-title">
+        <header class="preview-header">
+            <h2 id="preview-title"></h2>
+            <form method="dialog">
+                <button class="button button-secondary" type="submit">Close</button>
+            </form>
+        </header>
+        <img id="preview-image" alt="">
+    </dialog>
 
     <script>
-        function openModal(cardElement) {
-            const modal = document.getElementById("myModal");
-            const modalImg = document.getElementById("modal-img");
-            const imgElement = cardElement.querySelector("img");
+        const preview = document.getElementById('certificate-preview');
+        const previewImage = document.getElementById('preview-image');
+        const previewTitle = document.getElementById('preview-title');
 
-            modalImg.src = imgElement.src;
-            modal.classList.add("fade-in");
-        }
+        document.querySelector('.certificates').addEventListener('click', event => {
+            const opener = event.target.closest('.certificate-open');
+            if (!opener) return;
 
-        function closeModal() {
-            const modal = document.getElementById("myModal");
-            modal.classList.remove("fade-in");
-        }
+            const certificate = opener.closest('.certificate-card').querySelector('img');
+            previewImage.src = certificate.src;
+            previewImage.alt = certificate.alt;
+            previewTitle.textContent = opener.textContent;
+            preview.showModal();
+        });
     </script>
 
     <footer>
         <p>&copy; 2025 Ishan Singh. All rights reserved.</p>
     </footer>
+    <script src="js/script.js"></script>
 </body>
 </html>

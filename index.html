@@ -11,43 +11,65 @@
     <title>Ishan Singh | Portfolio</title>
 </head>
 
-<body>
+<body id="home">
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
         <div class="container page-header">
-            <a href="#" class="logo" aria-label="Ishan Singh home">
-                <img src="image/ishan logo.png" alt="Ishan Singh logo">
+            <a href="#home" class="site-logo">
+                <img src="image/ishan logo.png" width="450" height="200" alt="Ishan Singh home">
             </a>
 
-            <input type="checkbox" id="click">
-            <label for="click" class="mainicon" aria-label="Toggle navigation">
-                <span class="menu">
-                    <i class="bx bx-menu"></i>
-                </span>
-            </label>
+            <button class="menu-toggle icon-button" type="button" aria-label="Toggle navigation" aria-controls="site-navigation" aria-expanded="false" hidden></button>
+            <nav id="site-navigation" class="site-navigation" aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="certiffication.html">Certifications</a></li>
+                    <li class="nav-contact-links">
+                        <a href="#contact">Contact</a>
+                        <a class="button button-secondary header-consulting" href="#consulting">Consulting</a>
+                    </li>
+                </ul>
+            </nav>
 
-            <ul class="nav-links">
-                <li><a href="#" class="active" style="--navAni:1">Home</a></li>
-                <li><a href="certiffication.html" style="--navAni:2">Certifications</a></li>
-                <li><a href="#skills" style="--navAni:3">Skills</a></li>
-                <li><a href="#services" style="--navAni:4">Services</a></li>
-                <li><a href="#projects" style="--navAni:5">Projects</a></li>
-                <li><a href="#contact" style="--navAni:6">Contact</a></li>
-            </ul>
-
-            <label class="mode" aria-label="Toggle dark mode">
-                <input type="checkbox" id="darkModeToggle">
-                <i class="bx bxs-moon"></i>
-            </label>
+            <button class="theme-toggle icon-button" type="button" aria-label="Light theme" aria-pressed="false"></button>
         </div>
     </header>
 
-    <main>
+    <main id="main-content">
         <section class="hero-section">
+            <div class="hero-code-background" aria-hidden="true">
+                <div class="hero-code-fragment hero-code-java">
+                    <div class="hero-code-tab"><span>Portfolio.java</span><strong>Java</strong></div>
+                    <pre><code><span class="syntax-keyword">class</span> Portfolio {
+  <span class="syntax-keyword">String</span> status() { <span class="syntax-keyword">return</span> <span class="hero-code-string">"Ready"</span>; }
+}</code></pre>
+                </div>
+                <div class="hero-code-fragment hero-code-react">
+                    <div class="hero-code-tab"><span>ProjectCard.jsx</span><strong>React</strong></div>
+                    <pre><code><span class="syntax-keyword">export function</span> ProjectCard({ name }) {
+  <span class="syntax-keyword">return</span> <span class="hero-code-string">&lt;article&gt;</span>{name}<span class="hero-code-string">&lt;/article&gt;</span>;
+}</code></pre>
+                </div>
+                <div class="hero-code-fragment hero-code-node">
+                    <div class="hero-code-tab"><span>server.js</span><strong>Node.js</strong></div>
+                    <pre><code><span class="syntax-keyword">const</span> app = express();
+app.get(<span class="hero-code-string">'/health'</span>, (_, res) =&gt; {
+  res.send(<span class="hero-code-string">'ok'</span>);
+});</code></pre>
+                </div>
+                <div class="hero-code-fragment hero-code-terminal">
+                    <div class="hero-code-tab"><span>~/portfolio</span><strong>Terminal</strong></div>
+                    <pre><code><span class="hero-code-string">$</span> npm run build
+<span class="hero-code-string">✓</span> Build complete
+<span class="hero-code-string">$</span> <span class="hero-code-cursor"></span></code></pre>
+                </div>
+            </div>
             <div class="container main">
                 <div class="detail">
-                    <p class="eyebrow">Software Engineer - Full Stack Developer - Tech Problem Solver</p>
-                    <h3>Hi, it's me</h3>
-                    <h1> <span>Ishan Singh</span></h1>
+                    <p class="hero-role"><span aria-hidden="true">~/</span> Software Engineer &amp; Full Stack Developer</p>
+                    <h1>Ishan Singh<span aria-hidden="true">_</span></h1>
                     <p class="hero-copy">
                          Full Stack and Software Engineer with strong expertise in web development,
                         cloud technologies, tech consulting, project management, and problem-solving.
@@ -55,136 +77,326 @@
                     </p>
 
                     <div class="hero-actions">
-                        <a class="button button-primary" href="Resume/ishanResume.pdf" target="_blank">View Resume</a>
-                        <a class="button button-secondary" href="https://wa.me/917483937126" target="_blank">Hire Me</a>
+                        <a class="button button-primary" href="https://wa.me/917483937126" target="_blank" rel="noopener">Hire Me <i class="bx bxl-whatsapp" aria-hidden="true"></i></a>
+                        <a class="button button-secondary" href="Resume/ishanResume.pdf" target="_blank" rel="noopener">View Resume <i class="bx bx-link-external" aria-hidden="true"></i></a>
                     </div>
 
-                    <div class="hero-highlights">
-                        <div class="highlight-card">
-                            <strong>Full Stack</strong>
-                            <span>Web apps, backend systems, and deployment</span>
-                        </div>
-                        <div class="highlight-card">
-                            <strong>Cloud and Ops</strong>
-                            <span>AWS foundations, APIs, and scalable delivery</span>
-                        </div>
-                    </div>
-
-                    <div class="social">
-                        <a href="https://www.linkedin.com/in/ishan-singh-61a0701b2/" style="--socialAni:1" target="_blank" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
-                        <a href="https://www.instagram.com/ishan.singh_7" style="--socialAni:2" target="_blank" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
-                        <a href="https://github.com/ishansingh7" style="--socialAni:3" target="_blank" aria-label="GitHub"><i class="bx bxl-github"></i></a>
-                        <a href="https://www.facebook.com/ishan.thakuri0" style="--socialAni:4" target="_blank" aria-label="Facebook"><i class="bx bxl-facebook-circle"></i></a>
-                        <a href="tel:+917483937126" style="--socialAni:5" aria-label="Phone"><i class="bx bxl-whatsapp"></i></a>
-                        <a href="https://twitter.com/ishansingh2015" style="--socialAni:6" target="_blank" aria-label="Twitter"><i class="bx bxl-twitter"></i></a>
-                    </div>
+                    <nav class="social" aria-label="Social links">
+                        <a href="https://github.com/ishansingh7" target="_blank" rel="noopener"><img src="image/socail icons/github.svg" width="20" height="20" alt="">GitHub</a>
+                        <a href="https://www.linkedin.com/in/ishan-singh-61a0701b2/" target="_blank" rel="noopener"><img src="image/socail icons/link.png" width="20" height="20" alt="">LinkedIn</a>
+                        <a href="https://www.instagram.com/ishan.singh_7" target="_blank" rel="noopener"><img src="image/socail icons/insta.png" width="20" height="20" alt="">Instagram</a>
+                        <a href="https://www.facebook.com/ishan.thakuri0" target="_blank" rel="noopener"><img src="image/socail icons/facebook.png" width="20" height="20" alt="">Facebook</a>
+                        <a href="https://twitter.com/ishansingh2015" target="_blank" rel="noopener"><img src="image/socail icons/twitter.svg" width="20" height="20" alt="">Twitter</a>
+                        <a href="tel:+917483937126"><img src="image/socail icons/phone.svg" width="20" height="20" alt="">Phone</a>
+                    </nav>
                 </div>
 
-                <div class="img-sec">
-                    <div class="images">
-                        <img src="image/ishan.jpg" alt="Portrait of Ishan Singh" class="img-w">
+                <aside class="profile-window" aria-label="Developer profile">
+                    <div class="window-bar">
+                        <span class="window-controls" aria-hidden="true"><span></span><span></span><span></span></span>
+                        <span>profile.ts</span>
+                        <i class="bx bx-code-alt" aria-hidden="true"></i>
                     </div>
-                </div>
+                    <img src="image/ishan.jpg" alt="Portrait of Ishan Singh" class="profile-portrait">
+                    <div class="profile-code">
+                        <code><span class="syntax-keyword">const</span> focus = [</code>
+                        <ul>
+                            <li>"Web apps",</li>
+                            <li>"Backend systems",</li>
+                            <li>"Cloud &amp; DevOps"</li>
+                        </ul>
+                        <code>];</code>
+                    </div>
+                </aside>
             </div>
+            <button class="hero-motion-toggle" type="button" hidden>Pause animation</button>
         </section>
 
         <section id="skills" class="section-block">
             <div class="container">
                 <div class="section-heading">
-                    <p class="section-kicker">Capabilities</p>
+                    <p class="section-kicker">Tech stack</p>
                     <h2>Skills That Power My Work</h2>
                     <p>I work across software engineering, backend systems, cloud foundations, and practical product delivery.</p>
                 </div>
 
                 <div class="skills-cluster">
-                    <div class="skills-container">
-                        <h3 class="skills-header">Programming Skills</h3>
-                        <div class="skills-grid">
-                            <div class="skill-item">
-                                <img src="image/skills/java.png" alt="Java" class="skill-img">
-                                <p class="skill-name">Java</p>
+                    <div class="skills-container skills-stack">
+                        <h3 class="skills-header">
+                            <i class="bx bx-layer" aria-hidden="true"></i>
+                            Full Stack Development
+                        </h3>
+                        <div class="skills-stack-groups">
+                            <div>
+                                <h4>Frontend</h4>
+                                <ul class="skills-grid" role="list">
+                                    <li class="skill-item">
+                                        <img src="image/skills/html.png" alt="" class="skill-img" loading="lazy">
+                                        <span class="skill-name">HTML and CSS</span>
+                                    </li>
+                                    <li class="skill-item">
+                                        <img src="image/skills/javascript.png" alt="" class="skill-img" loading="lazy">
+                                        <span class="skill-name">JavaScript</span>
+                                    </li>
+                                    <li class="skill-item">
+                                        <span class="skill-img skill-react" aria-hidden="true"><i class="bx bxl-react"></i></span>
+                                        <span class="skill-name">React.js</span>
+                                    </li>
+                                </ul>
                             </div>
-                            <div class="skill-item">
-                                <img src="image/skills/python.png" alt="Python" class="skill-img">
-                                <p class="skill-name">Python</p>
-                            </div>
-                            <div class="skill-item">
-                                <img src="image/skills/c++.png" alt="C and C++" class="skill-img">
-                                <p class="skill-name">C and C++</p>
-                            </div>
-                            <div class="skill-item">
-                                <img src="image/skills/html.png" alt="HTML and CSS" class="skill-img">
-                                <p class="skill-name">HTML and CSS</p>
-                            </div>
-                            <div class="skill-item">
-                                <img src="image/skills/javascript.png" alt="JavaScript" class="skill-img">
-                                <p class="skill-name">JavaScript</p>
+                            <div>
+                                <h4>Backend &amp; APIs</h4>
+                                <ul class="skills-grid" role="list">
+                                    <li class="skill-item">
+                                        <img src="image/backend/nodejs.png" alt="" class="skill-img" loading="lazy">
+                                        <span class="skill-name">Node.js</span>
+                                    </li>
+                                    <li class="skill-item">
+                                        <img src="image/backend/express.png" alt="" class="skill-img" loading="lazy">
+                                        <span class="skill-name">Express.js</span>
+                                    </li>
+                                    <li class="skill-item">
+                                        <img src="image/backend/django.png" alt="" class="skill-img" loading="lazy">
+                                        <span class="skill-name">Django</span>
+                                    </li>
+                                    <li class="skill-item">
+                                        <img src="image/backend/fastApi.png" alt="" class="skill-img" loading="lazy">
+                                        <span class="skill-name">API Development</span>
+                                    </li>
+                                    <li class="skill-item">
+                                        <img src="image/backend/ngnx.png" alt="" class="skill-img" loading="lazy">
+                                        <span class="skill-name">NGINX</span>
+                                    </li>
+                                </ul>
                             </div>
                         </div>
                     </div>
 
                     <div class="skills-container">
-                        <h3 class="skills-header">Backend Management Skills</h3>
-                        <div class="skills-grid">
-                            <div class="skill-item">
-                                <img src="image/backend/nodejs.png" alt="NodeJS" class="skill-img">
-                                <p class="skill-name">NodeJS</p>
-                            </div>
-                            <div class="skill-item">
-                                <img src="image/backend/express.png" alt="ExpressJS" class="skill-img">
-                                <p class="skill-name">ExpressJS</p>
-                            </div>
-                            <div class="skill-item">
-                                <img src="image/backend/django.png" alt="Django" class="skill-img">
-                                <p class="skill-name">Django</p>
-                            </div>
-                            <div class="skill-item">
-                                <img src="image/backend/fastApi.png" alt="API Development" class="skill-img">
-                                <p class="skill-name">API Development</p>
-                            </div>
-                            <div class="skill-item">
-                                <img src="image/backend/ngnx.png" alt="NGINX" class="skill-img">
-                                <p class="skill-name">NGINX</p>
-                            </div>
-                        </div>
-                    </div>
-                     <div class="skills-container">
-                        <h3 class="skills-header">Cloud Technologies &  DevOps Tools</h3>
-                        <div class="skills-grid">
-                            <div class="skill-item">
-                                <img src="image/skills/aws.png" alt="AWS Cloud" class="skill-img">
-                                <p class="skill-name">AWS Cloud</p>
-                            </div>
-                             <div class="skill-item">
-                                <img src="image/skills/jenkins.png" alt="Jenkins" class="skill-img">
-                                <p class="skill-name">Jenkins</p>
-                            </div>
-                             <div class="skill-item">
-                                <img src="image/skills/docker.png" alt="Docker" class="skill-img">
-                                <p class="skill-name">Docker</p>
-                            </div>
-                           
-                        </div>
+                        <h3 class="skills-header">
+                            <i class="bx bx-code-alt" aria-hidden="true"></i>
+                            Programming
+                        </h3>
+                        <ul class="skills-grid" role="list">
+                            <li class="skill-item">
+                                <img src="image/skills/java.png" alt="" class="skill-img" loading="lazy">
+                                <span class="skill-name">Java</span>
+                            </li>
+                            <li class="skill-item">
+                                <img src="image/skills/python.png" alt="" class="skill-img" loading="lazy">
+                                <span class="skill-name">Python</span>
+                            </li>
+                            <li class="skill-item">
+                                <img src="image/skills/c++.png" alt="" class="skill-img" loading="lazy">
+                                <span class="skill-name">C and C++</span>
+                            </li>
+                        </ul>
                     </div>
 
                     <div class="skills-container">
-                        <h3 class="skills-header">Database Management</h3>
-                        <div class="skills-grid">
-                            <div class="skill-item">
-                                <img src="image/backend/batabase/sql.png" alt="SQL" class="skill-img">
-                                <p class="skill-name">SQL</p>
-                            </div>
-                            <div class="skill-item">
-                                <img src="image/backend/batabase/mangodb.png" alt="MongoDB" class="skill-img">
-                                <p class="skill-name">MongoDB</p>
-                            </div>
-                            <div class="skill-item">
-                                <img src="image/backend/batabase/oracle.png" alt="Oracle Database" class="skill-img">
-                                <p class="skill-name">Oracle Database</p>
-                            </div>
-                        </div>
+                        <h3 class="skills-header">
+                            <i class="bx bx-cloud" aria-hidden="true"></i>
+                            Cloud &amp; DevOps
+                        </h3>
+                        <ul class="skills-grid" role="list">
+                            <li class="skill-item">
+                                <img src="image/skills/aws.png" alt="" class="skill-img" loading="lazy">
+                                <span class="skill-name">AWS Cloud</span>
+                            </li>
+                            <li class="skill-item">
+                                <img src="image/skills/jenkins.png" alt="" class="skill-img" loading="lazy">
+                                <span class="skill-name">Jenkins</span>
+                            </li>
+                            <li class="skill-item">
+                                <img src="image/skills/docker.png" alt="" class="skill-img" loading="lazy">
+                                <span class="skill-name">Docker</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="skills-container">
+                        <h3 class="skills-header">
+                            <i class="bx bx-data" aria-hidden="true"></i>
+                            Databases
+                        </h3>
+                        <ul class="skills-grid" role="list">
+                            <li class="skill-item">
+                                <img src="image/backend/batabase/sql.png" alt="" class="skill-img" loading="lazy">
+                                <span class="skill-name">SQL</span>
+                            </li>
+                            <li class="skill-item">
+                                <img src="image/backend/batabase/mangodb.png" alt="" class="skill-img" loading="lazy">
+                                <span class="skill-name">MongoDB</span>
+                            </li>
+                            <li class="skill-item">
+                                <img src="image/backend/batabase/oracle.png" alt="" class="skill-img" loading="lazy">
+                                <span class="skill-name">Oracle Database</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="skills-container">
+                        <h3 class="skills-header">
+                            <i class="bx bx-shield" aria-hidden="true"></i>
+                            Cybersecurity Tools
+                        </h3>
+                        <ul class="skills-grid" role="list">
+                            <li class="skill-item">
+                                <img src="image/skills/wireshark.svg" alt="" class="skill-img" loading="lazy">
+                                <span class="skill-name">Wireshark</span>
+                            </li>
+                            <li class="skill-item">
+                                <img src="image/skills/burp-suite.svg" alt="" class="skill-img" loading="lazy">
+                                <span class="skill-name">Burp Suite</span>
+                            </li>
+                            <li class="skill-item">
+                                <img src="image/skills/nmap.png" alt="" class="skill-img" loading="lazy">
+                                <span class="skill-name">Nmap</span>
+                            </li>
+                        </ul>
                     </div>
                 </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section-block">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-kicker">Portfolio</p>
+                    <h2>Projects and Recent Work</h2>
+                    <p>A mix of freelance work, product ideas, and software projects built across web, AI, and operations.</p>
+                    <a class="project-link project-link-secondary" href="#github-projects">See GitHub repositories</a>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <img loading="lazy" src="image/project/aiml.png" alt="HealthMate project" class="project-image">
+                        <div class="project-info">
+                            <h3 class="project-title">HealthMate Symptom Checker</h3>
+                            <p class="project-description">An AI and ML healthcare project that predicts diseases and gives health suggestions using NLP and machine learning.</p>
+                            <div class="project-links">
+                                <a href="https://healthmate-symptom-checker-health-rem4.onrender.com" target="_blank" class="project-link project-link-demo">Live Demo</a>
+                                <a href="https://github.com/ishansingh7/HealthMate-Symptom-Checker-Health-Suggestion-Bot" target="_blank" class="project-link project-link-secondary">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img loading="lazy" src="image/project/delivery.png" alt="Delivery tracking project" class="project-image">
+                        <div class="project-info">
+                            <h3 class="project-title">Delivery Tracking and Logistic</h3>
+                            <p class="project-description">A MERN-based logistics app for managing orders, delivery tracking, driver assignment, and real-time shipment workflows.</p>
+                            <div class="project-links">
+                                <a href="https://moveyeasy.vercel.app" target="_blank" class="project-link project-link-demo">Live Demo</a>
+                                <a href="https://github.com/ishansingh7/Delivery-Tracking-and-Logistic-Management" target="_blank" class="project-link project-link-secondary">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img loading="lazy" src="image/project/tra.png" alt="TravelGo project" class="project-image">
+                        <div class="project-info">
+                            <h3 class="project-title">TravelGo</h3>
+                            <p class="project-description">A travel platform concept for booking and managing flights, trains, buses, taxis, hotels, and tour packages in one place.</p>
+                            <div class="project-links">
+                                <a href="https://bespoke-daifuku-66ff35.netlify.app" target="_blank" class="project-link project-link-demo">Live Demo</a>
+                                <a href="https://github.com/ishansingh7/TravelGo?tab=readme-ov-file" target="_blank" class="project-link project-link-secondary">GitHub</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img loading="lazy" src="image/project/deliveryGurd.webp" alt="DeliveryShield" class="project-image">
+                        <div class="project-info">
+                            <h3 class="project-title">DeliveryShield – AI-Powered Parametric Insurance Platform</h3>
+                            <p class="project-description">DeliveryShield is an AI-powered parametric insurance platform for India’s
+                                 gig workers, offering instant income protection against
+                                disruptions like bad weather, pollution, and curfews through automated claims and payouts.</p>
+                            <div class="project-links">
+                                <a href="https://deliveryshield.vercel.app/login" target="_blank" class="project-link project-link-demo">Live Demo</a>
+                                <a href="https://github.com/ishansingh7/DeliveryShield-" target="_blank" class="project-link">View Project</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img loading="lazy" src="image/project/governmnet.png" alt="Government analytics dashboard project" class="project-image">
+                        <div class="project-info">
+                            <h3 class="project-title">Government Analytics Dashboard</h3>
+                            <p class="project-description">A modern dashboard concept for complaint tracking, ministry performance analysis, and transparency around budget and progress.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/ishansingh7/Government-Analytics-Dashboaard" target="_blank" class="project-link">View Project</a>
+                            </div>
+                        </div>
+                    </article>
+                     <article class="project-card">
+                        <img loading="lazy" src="image/project/lnaguage.png" alt="Bank management system project" class="project-image">
+                        <div class="project-info">
+                            <h3 class="project-title">language Translator</h3>
+                            <p class="project-description">This web Application which transaltes all kinds of the language .
+                        It is developed using python , HTML,Django ,.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/ishansingh7/python-language-translator-" target="_blank" class="project-link">View Project</a>
+                            </div>
+                        </div>
+                    </article>
+                     <article class="project-card">
+                        <img loading="lazy" src="image/project/nepal resale.png" alt="Bank management system project" class="project-image">
+                        <div class="project-info">
+                            <h3 class="project-title">Nepal Resale</h3>
+                            <p class="project-description">TThis Automobile Buying and Selling platform using WordPress, a vendor
+                        management system, and HTML codes as a freelancer..,.</p>
+                            <div class="project-links">
+                                <a href="https://nepalresale.com" target="_blank" class="project-link">View Project</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img loading="lazy" src="image/project/bank.png" alt="Bank management system project" class="project-image">
+                        <div class="project-info">
+                            <h3 class="project-title">Bank Management System</h3>
+                            <p class="project-description">A Java and SQL application built during internship training to manage banking workflows and core account features.</p>
+                            <div class="project-links">
+                                <a href="https://github.com/ishansingh7/Banking-Application" target="_blank" class="project-link">View Project</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="github-projects" class="section-block" aria-labelledby="github-projects-heading">
+            <div class="container">
+                <div class="github-projects-panel">
+                    <header class="github-projects-header">
+                        <div class="github-projects-heading">
+                            <i class="bx bxl-github" aria-hidden="true"></i>
+                            <h2 id="github-projects-heading">GitHub Repositories</h2>
+                        </div>
+                        <a id="github-profile" class="project-link project-link-secondary" href="https://github.com/ishansingh7?tab=repositories">
+                            Browse on GitHub <i class="bx bx-link-external" aria-hidden="true"></i>
+                        </a>
+                    </header>
+
+                    <p id="github-projects-status" class="github-projects-status" role="status"></p>
+                    <p id="github-projects-scroll-hint" class="github-projects-scroll-hint" hidden>Scroll to see more repositories <i class="bx bx-down-arrow-alt" aria-hidden="true"></i></p>
+                    <ul id="github-projects-list" class="github-projects-list" role="list" aria-labelledby="github-projects-heading" hidden></ul>
+                </div>
+
+                <template id="github-project-template">
+                    <li class="github-project-row">
+                        <i class="bx bx-book-bookmark github-project-icon" aria-hidden="true"></i>
+                        <div class="github-project-info">
+                            <h3 class="project-title">
+                                <a class="github-repo-link" target="_blank" rel="noopener noreferrer"></a>
+                            </h3>
+                            <p class="project-description"></p>
+                            <p class="github-project-language" hidden></p>
+                        </div>
+                        <a class="project-link project-link-demo github-demo-link" target="_blank" rel="noopener noreferrer" hidden>Live Demo</a>
+                    </li>
+                </template>
             </div>
         </section>
 
@@ -198,7 +410,7 @@
 
                 <div class="services">
                     <article class="service">
-                        <img src="image/services/softwaredevelopment.png" alt="Full Stack Development">
+                        <img loading="lazy" src="image/services/softwaredevelopment.png" alt="Full Stack Development">
                         <div class="service-overlay">
                             <p class="service-tag">Build</p>
                             <h3 class="service-title">Full Stack Development</h3>
@@ -207,7 +419,7 @@
                     </article>
 
                     <article class="service">
-                        <img src="image/services/backenddep.png" alt="Backend Development">
+                        <img loading="lazy" src="image/services/backenddep.png" alt="Backend Development">
                         <div class="service-overlay">
                             <p class="service-tag">Scale</p>
                             <h3 class="service-title">Backend Development</h3>
@@ -216,7 +428,7 @@
                     </article>
 
                     <article class="service">
-                        <img src="image/services/software.png" alt="Software Engineering">
+                        <img loading="lazy" src="image/services/software.png" alt="Software Engineering">
                         <div class="service-overlay">
                             <p class="service-tag">Engineer</p>
                             <h3 class="service-title">Software Engineering</h3>
@@ -225,7 +437,7 @@
                     </article>
 
                     <article class="service">
-                        <img src="image/services/devops.png" alt="DevOps Engineering">
+                        <img loading="lazy" src="image/services/devops.png" alt="DevOps Engineering">
                         <div class="service-overlay">
                             <p class="service-tag">Service</p>
                             <h3 class="service-title">DevOps Engineering</h3>
@@ -233,7 +445,7 @@
                         </div>
                     </article>
                      <article class="service">
-                        <img src="image/services/wordpress.png" alt="WordPress">
+                        <img loading="lazy" src="image/services/wordpress.png" alt="WordPress">
                         <div class="service-overlay">
                             <p class="service-tag">Launch</p>
                             <h3 class="service-title">WordPress</h3>
@@ -242,7 +454,7 @@
                     </article>
 
                     <article class="service">
-                        <img src="image/services/digitalmarketin.png" alt="Digital Marketing">
+                        <img loading="lazy" src="image/services/digitalmarketin.png" alt="Digital Marketing">
                         <div class="service-overlay">
                             <p class="service-tag">Grow</p>
                             <h3 class="service-title">Digital Marketing</h3>
@@ -251,7 +463,7 @@
                     </article>
 
                     <article class="service">
-                        <img src="image/services/project management.png" alt="Project Management">
+                        <img loading="lazy" src="image/services/project management.png" alt="Project Management">
                         <div class="service-overlay">
                             <p class="service-tag">Lead</p>
                             <h3 class="service-title">Project Management</h3>
@@ -262,117 +474,11 @@
             </div>
         </section>
 
-        <section id="projects" class="section-block">
-            <div class="container">
-                <div class="section-heading">
-                    <p class="section-kicker">Portfolio</p>
-                    <h2>Projects and Recent Work</h2>
-                    <p>A mix of freelance work, product ideas, and software projects built across web, AI, and operations.</p>
-                </div>
-
-                <div class="projects-grid">
-                    <article class="project-card">
-                        <img src="image/project/aiml.png" alt="HealthMate project" class="project-image">
-                        <div class="project-info">
-                            <h3 class="project-title">HealthMate Symptom Checker</h3>
-                            <p class="project-description">An AI and ML healthcare project that predicts diseases and gives health suggestions using NLP and machine learning.</p>
-                            <div class="project-links">
-                                <a href="https://healthmate-symptom-checker-health-rem4.onrender.com" target="_blank" class="project-link">Live Demo</a>
-                                <a href="https://github.com/ishansingh7/HealthMate-Symptom-Checker-Health-Suggestion-Bot" target="_blank" class="project-link project-link-secondary">GitHub</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <img src="image/project/delivery.png" alt="Delivery tracking project" class="project-image">
-                        <div class="project-info">
-                            <h3 class="project-title">Delivery Tracking and Logistic</h3>
-                            <p class="project-description">A MERN-based logistics app for managing orders, delivery tracking, driver assignment, and real-time shipment workflows.</p>
-                            <div class="project-links">
-                                <a href="https://moveyeasy.vercel.app" target="_blank" class="project-link">Live Demo</a>
-                                <a href="https://github.com/ishansingh7/Delivery-Tracking-and-Logistic-Management" target="_blank" class="project-link project-link-secondary">GitHub</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <img src="image/project/tra.png" alt="TravelGo project" class="project-image">
-                        <div class="project-info">
-                            <h3 class="project-title">TravelGo</h3>
-                            <p class="project-description">A travel platform concept for booking and managing flights, trains, buses, taxis, hotels, and tour packages in one place.</p>
-                            <div class="project-links">
-                                <a href="https://bespoke-daifuku-66ff35.netlify.app" target="_blank" class="project-link">Live Demo</a>
-                                <a href="https://github.com/ishansingh7/TravelGo?tab=readme-ov-file" target="_blank" class="project-link project-link-secondary">GitHub</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <img src="image/project/deliveryGurd.webp" alt="DeliveryShield" class="project-image">
-                        <div class="project-info">
-                            <h3 class="project-title">DeliveryShield – AI-Powered Parametric Insurance Platform</h3>
-                            <p class="project-description">DeliveryShield is an AI-powered parametric insurance platform for India’s
-                                 gig workers, offering instant income protection against 
-                                disruptions like bad weather, pollution, and curfews through automated claims and payouts.</p>
-                            <div class="project-links">
-                                 <a href="https://deliveryshield.vercel.app/login" target="_blank" class="project-link">Live Demo</a>
-                                <a href="https://github.com/ishansingh7/DeliveryShield-" target="_blank" class="project-link">View Project</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <img src="image/project/governmnet.png" alt="Government analytics dashboard project" class="project-image">
-                        <div class="project-info">
-                            <h3 class="project-title">Government Analytics Dashboard</h3>
-                            <p class="project-description">A modern dashboard concept for complaint tracking, ministry performance analysis, and transparency around budget and progress.</p>
-                            <div class="project-links">
-                                <a href="https://github.com/ishansingh7/Government-Analytics-Dashboaard" target="_blank" class="project-link">View Project</a>
-                            </div>
-                        </div>
-                    </article>
-                     <article class="project-card">
-                        <img src="image\project\lnaguage.png" alt="Bank management system project" class="project-image">
-                        <div class="project-info">
-                            <h3 class="project-title">language Translator</h3>
-                            <p class="project-description">This web Application which transaltes all kinds of the language .
-                        It is developed using python , HTML,Django ,.</p>
-                            <div class="project-links">
-                                <a href="https://github.com/ishansingh7/python-language-translator-" target="_blank" class="project-link">View Project</a>
-                            </div>
-                        </div>
-                    </article>
-                     <article class="project-card">
-                        <img src="image\project\nepal resale.png" alt="Bank management system project" class="project-image">
-                        <div class="project-info">
-                            <h3 class="project-title">Nepal Resale</h3>
-                            <p class="project-description">TThis Automobile Buying and Selling platform using WordPress, a vendor
-                        management system, and HTML codes as a freelancer..,.</p>
-                            <div class="project-links">
-                                <a href="https://nepalresale.com" target="_blank" class="project-link">View Project</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <img src="image/project/bank.png" alt="Bank management system project" class="project-image">
-                        <div class="project-info">
-                            <h3 class="project-title">Bank Management System</h3>
-                            <p class="project-description">A Java and SQL application built during internship training to manage banking workflows and core account features.</p>
-                            <div class="project-links">
-                                <a href="https://github.com/ishansingh7/Banking-Application" target="_blank" class="project-link">View Project</a>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="section-block">
+        <section id="consulting" class="section-block">
             <div class="container">
                 <div class="startup-section">
                     <div class="section-heading startup-heading">
-                        <p class="section-kicker">Startup</p>
+                        <p class="section-kicker">Startup &amp; Consulting</p>
                         <h2>Nepal Technical Association</h2>
                     </div>
 
@@ -426,7 +532,7 @@
                         <div class="client-name">Online E-Store</div>
                     </div>
                     <div class="client-card">
-                        <img src="image/project/nepal resale.png" alt="Nepal Resale logo">
+                        <img loading="lazy" src="image/project/nepal resale.png" alt="Nepal Resale logo">
                         <div class="client-name">Nepal Resale</div>
                     </div>
                     <div class="client-card">
@@ -445,20 +551,20 @@
                         <h2>Let's Build Something Useful</h2>
                         <form action="#" method="post">
                             <div class="input-box">
-                                <input type="text" name="name" required>
-                                <label>Name</label>
+                                <label for="contact-name">Name</label>
+                                <input id="contact-name" type="text" name="name" autocomplete="name" required>
                             </div>
                             <div class="input-box">
-                                <input type="email" name="email" required>
-                                <label>Email</label>
+                                <label for="contact-email">Email</label>
+                                <input id="contact-email" type="email" name="email" autocomplete="email" required>
                             </div>
                             <div class="input-box">
-                                <input type="text" name="subject" required>
-                                <label>Subject</label>
+                                <label for="contact-subject">Subject</label>
+                                <input id="contact-subject" type="text" name="subject" required>
                             </div>
                             <div class="input-box textarea">
-                                <textarea name="message" required></textarea>
-                                <label>Message</label>
+                                <label for="contact-message">Message</label>
+                                <textarea id="contact-message" name="message" required></textarea>
                             </div>
                             <button type="submit" class="send-btn">Send Message</button>
                         </form>
@@ -501,10 +607,11 @@
     </main>
 
     <footer>
-        <p>&copy; 2025 Ishan Singh. All rights reserved.</p>
+        <p>&copy; 2026 Ishan Singh. All rights reserved.</p>
     </footer>
 
     <script src="js/script.js"></script>
+    <script src="js/github-projects.js"></script>
 </body>
 
 </html>
