@@ -19,17 +19,14 @@
                 <img src="image/ishan logo.png" width="450" height="200" alt="Ishan Singh home">
             </a>
 
-            <button class="menu-toggle icon-button" type="button" aria-label="Toggle navigation" aria-controls="site-navigation" aria-expanded="false" hidden></button>
-            <nav id="site-navigation" class="site-navigation" aria-label="Main navigation">
+            <nav class="site-navigation" aria-label="Main navigation">
                 <ul class="nav-links">
                     <li><a href="#skills">Skills</a></li>
                     <li><a href="#projects">Projects</a></li>
                     <li><a href="#services">Services</a></li>
-                    <li><a href="certiffication.html">Certifications</a></li>
-                    <li class="nav-contact-links">
-                        <a href="#contact">Contact</a>
-                        <a class="button button-secondary header-consulting" href="#consulting">Consulting</a>
-                    </li>
+                    <li class="nav-mobile-link"><a href="certiffication.html">Certifications</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li class="nav-mobile-link"><a class="button button-secondary header-consulting" href="#consulting">Consulting</a></li>
                 </ul>
             </nav>
 
@@ -91,23 +88,14 @@ app.get(<span class="hero-code-string">'/health'</span>, (_, res) =&gt; {
                     </nav>
                 </div>
 
-                <aside class="profile-window" aria-label="Developer profile">
+                <figure class="profile-window">
                     <div class="window-bar">
                         <span class="window-controls" aria-hidden="true"><span></span><span></span><span></span></span>
-                        <span>profile.ts</span>
-                        <i class="bx bx-code-alt" aria-hidden="true"></i>
+                        <span>ishan.jpg</span>
+                        <i class="bx bx-image" aria-hidden="true"></i>
                     </div>
-                    <img src="image/ishan.jpg" alt="Portrait of Ishan Singh" class="profile-portrait">
-                    <div class="profile-code">
-                        <code><span class="syntax-keyword">const</span> focus = [</code>
-                        <ul>
-                            <li>"Web apps",</li>
-                            <li>"Backend systems",</li>
-                            <li>"Cloud &amp; DevOps"</li>
-                        </ul>
-                        <code>];</code>
-                    </div>
-                </aside>
+                    <img src="image/ishan.jpg" width="562" height="932" alt="Portrait of Ishan Singh" class="profile-portrait">
+                </figure>
             </div>
             <button class="hero-motion-toggle" type="button" hidden>Pause animation</button>
         </section>

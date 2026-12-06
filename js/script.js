@@ -25,24 +25,6 @@ themeToggle.addEventListener('click', () => {
     }
 });
 
-const menuToggle = document.querySelector('.menu-toggle');
-
-if (menuToggle) {
-    const navigation = document.getElementById(menuToggle.getAttribute('aria-controls'));
-    menuToggle.hidden = false;
-
-    menuToggle.addEventListener('click', () => {
-        const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
-        menuToggle.setAttribute('aria-expanded', String(!isOpen));
-    });
-
-    navigation.addEventListener('click', event => {
-        if (event.target.closest('a')) {
-            menuToggle.setAttribute('aria-expanded', 'false');
-        }
-    });
-}
-
 const motionToggle = document.querySelector('.hero-motion-toggle');
 
 if (motionToggle) {
